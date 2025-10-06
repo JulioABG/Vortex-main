@@ -1,0 +1,15 @@
+A:\UNI\Universidad #7\Programacion\Vortice\Vortice\bin\Debug\Vortice.exe.config
+A:\UNI\Universidad #7\Programacion\Vortice\Vortice\bin\Debug\Vortice.exe
+A:\UNI\Universidad #7\Programacion\Vortice\Vortice\bin\Debug\Vortice.pdb
+A:\UNI\Universidad #7\Programacion\Vortice\Vortice\obj\Debug\Vortice.csproj.AssemblyReference.cache
+A:\UNI\Universidad #7\Programacion\Vortice\Vortice\obj\Debug\Vortice.csproj.CoreCompileInputs.cache
+A:\UNI\Universidad #7\Programacion\Vortice\Vortice\obj\Debug\Vortice.exe
+A:\UNI\Universidad #7\Programacion\Vortice\Vortice\obj\Debug\Vortice.pdb
+D:\IADA\Lenguajes de Programacion II\Unidad3\Vortex-main\Vortice\bin\Debug\Vortice.exe.config
+D:\IADA\Lenguajes de Programacion II\Unidad3\Vortex-main\Vortice\bin\Debug\Vortice.exe
+D:\IADA\Lenguajes de Programacion II\Unidad3\Vortex-main\Vortice\bin\Debug\Vortice.pdb
+D:\IADA\Lenguajes de Programacion II\Unidad3\Vortex-main\Vortice\obj\Debug\Vortice.csproj.AssemblyReference.cache
+D:\IADA\Lenguajes de Programacion II\Unidad3\Vortex-main\Vortice\obj\Debug\Vortice.exe.config
+D:\IADA\Lenguajes de Programacion II\Unidad3\Vortex-main\Vortice\obj\Debug\Vortice.csproj.CoreCompileInputs.cache
+D:\IADA\Lenguajes de Programacion II\Unidad3\Vortex-main\Vortice\obj\Debug\Vortice.exe
+D:\IADA\Lenguajes de Programacion II\Unidad3\Vortex-main\Vortice\obj\Debug\Vortice.pdb

@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\IADA\\Lenguajes de Programacion II\\Unidad3\\Vortex-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\IADA\\Lenguajes de Programacion II\\Unidad3\\Vortex-main\\Vortice\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Vortice\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\IADA\\Lenguajes de Programacion II\\Unidad3\\Vortex-main\\Vortice\\EventoInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Vortice\\EventoInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\IADA\\Lenguajes de Programacion II\\Unidad3\\Vortex-main\\Vortice\\IParticipante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Vortice\\IParticipante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\IADA\\Lenguajes de Programacion II\\Unidad3\\Vortex-main\\Vortice\\Participante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Vortice\\Participante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\IADA\\Lenguajes de Programacion II\\Unidad3\\Vortex-main\\Vortice\\SistemaVortice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Vortice\\SistemaVortice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\IADA\\Lenguajes de Programacion II\\Unidad3\\Vortex-main\\Vortice\\Evento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Vortice\\Evento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SistemaVortice.cs",
+              "DocumentMoniker": "D:\\IADA\\Lenguajes de Programacion II\\Unidad3\\Vortex-main\\Vortice\\SistemaVortice.cs",
+              "RelativeDocumentMoniker": "Vortice\\SistemaVortice.cs",
+              "ToolTip": "D:\\IADA\\Lenguajes de Programacion II\\Unidad3\\Vortex-main\\Vortice\\SistemaVortice.cs",
+              "RelativeToolTip": "Vortice\\SistemaVortice.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T02:21:48.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Evento.cs",
+              "DocumentMoniker": "D:\\IADA\\Lenguajes de Programacion II\\Unidad3\\Vortex-main\\Vortice\\Evento.cs",
+              "RelativeDocumentMoniker": "Vortice\\Evento.cs",
+              "ToolTip": "D:\\IADA\\Lenguajes de Programacion II\\Unidad3\\Vortex-main\\Vortice\\Evento.cs",
+              "RelativeToolTip": "Vortice\\Evento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T02:21:47.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EventoInfo.cs",
+              "DocumentMoniker": "D:\\IADA\\Lenguajes de Programacion II\\Unidad3\\Vortex-main\\Vortice\\EventoInfo.cs",
+              "RelativeDocumentMoniker": "Vortice\\EventoInfo.cs",
+              "ToolTip": "D:\\IADA\\Lenguajes de Programacion II\\Unidad3\\Vortex-main\\Vortice\\EventoInfo.cs",
+              "RelativeToolTip": "Vortice\\EventoInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T02:21:46.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IParticipante.cs",
+              "DocumentMoniker": "D:\\IADA\\Lenguajes de Programacion II\\Unidad3\\Vortex-main\\Vortice\\IParticipante.cs",
+              "RelativeDocumentMoniker": "Vortice\\IParticipante.cs",
+              "ToolTip": "D:\\IADA\\Lenguajes de Programacion II\\Unidad3\\Vortex-main\\Vortice\\IParticipante.cs",
+              "RelativeToolTip": "Vortice\\IParticipante.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T02:21:45.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Participante.cs",
+              "DocumentMoniker": "D:\\IADA\\Lenguajes de Programacion II\\Unidad3\\Vortex-main\\Vortice\\Participante.cs",
+              "RelativeDocumentMoniker": "Vortice\\Participante.cs",
+              "ToolTip": "D:\\IADA\\Lenguajes de Programacion II\\Unidad3\\Vortex-main\\Vortice\\Participante.cs",
+              "RelativeToolTip": "Vortice\\Participante.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T02:21:43.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\IADA\\Lenguajes de Programacion II\\Unidad3\\Vortex-main\\Vortice\\Program.cs",
+              "RelativeDocumentMoniker": "Vortice\\Program.cs",
+              "ToolTip": "D:\\IADA\\Lenguajes de Programacion II\\Unidad3\\Vortex-main\\Vortice\\Program.cs",
+              "RelativeToolTip": "Vortice\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T02:21:28.735Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
